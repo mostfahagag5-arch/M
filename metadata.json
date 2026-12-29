@@ -1,0 +1,6 @@
+{
+  "name": "قمة الذهب — Golden Summit",
+  "description": "لعبة تسلق جبل ثلاثية الأبعاد وقت الغروب مع صحة وطعام وعقبات وتقنيات رسم متقدمة مثل الظلال الناعمة ومحاكاة القماش والضباب الحجمي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
